@@ -28,6 +28,10 @@ Not tested: SQL Server 2016 and 2017, SSRS 2016 to 2019, Power BI Report Server,
 
 The scripts were written with AI help.
 
+## More
+
+A paid pack with eight more scripts is at https://payhip.com/plainsqltools.
+
 ## License
 
 You may use and change these scripts inside your company. Please do not resell them. Provided "as is", without warranty.
